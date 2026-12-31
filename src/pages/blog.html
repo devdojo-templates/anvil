@@ -1,0 +1,16 @@
+<!--
+    The writing index. Rows come from src/data/collections/posts.json;
+    each leads to its own page at /blog/{slug}.
+-->
+<LayoutsMain title="Writing" description="Notes on agents that write, the thirty per cent your platform never shipped, and what a two-week implementation actually looks like." current="/blog">
+
+    <SectionsPageHeader
+        heading="Writing"
+        body="Field notes from implementations, and the arguments behind how the product is built."
+        meta="4 posts" />
+
+    <SectionsPosts :items="posts" />
+
+    <SectionsSplitCta />
+
+</LayoutsMain>
